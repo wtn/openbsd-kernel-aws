@@ -42,9 +42,9 @@ Each tag publishes one immutable GitHub release with `{tag}-{arch}.tgz` bundles 
 architectures. Local builds default to `ERRATA=000`; override with `make build ERRATA=013`.
 
 ```sh
-make errata BUILD=79              # print current upstream kernel errata level
-make build BUILD=79 ARCH=amd64    # local build -> output/bundles/79-amd64-dev.tgz
-make build BUILD=79 ARCH=arm64 SP=n   # skip single-processor kernel build
+make errata BUILD=80              # print current upstream kernel errata level
+make build BUILD=80 ARCH=amd64    # local build -> output/bundles/80-amd64-dev.tgz
+make build BUILD=80 ARCH=arm64 SP=n   # skip single-processor kernel build
 ```
 
 Consume this through `openbsd-cloudimg`; this repo only owns the kernel bundle.
